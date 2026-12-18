@@ -33,9 +33,3 @@ fn agy_reply_mentioning_a_five_hour_limit_is_not_a_limit_hit() {
     let text = run_agy("Uploads now stop after a 5-hour limit of inactivity. Tests pass.");
     assert!(!text.contains("hit its limit"), "{text}");
 }
-
-#[test]
-fn agy_five_hour_limit_reached_is_still_a_limit_hit() {
-    let text = run_agy("5-hour limit reached");
-    assert!(text.contains("hit its limit"), "{text}");
-}

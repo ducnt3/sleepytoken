@@ -641,6 +641,14 @@ command = ["/bin/echo"]
                 "{name}"
             );
             assert!(
+                !matcher.hit(
+                    "Uploads now stop after a 5-hour limit of inactivity. Tests pass.",
+                    crate::limits::ExitStatus::Ok,
+                    63,
+                ),
+                "{name}"
+            );
+            assert!(
                 matcher.hit("Quota limit reached", crate::limits::ExitStatus::Failed, 19),
                 "{name}"
             );
