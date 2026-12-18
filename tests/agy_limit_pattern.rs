@@ -9,7 +9,7 @@ fn run_agy(reply: &str) -> String {
     let echo = format!("echo '{reply}'");
     std::fs::write(
         &config,
-        format!("[agents.agy]\ncommand = [\"sh\", \"-c\", \"{echo}\", \"{{prompt}}\"]\n"),
+        format!("[sources]\nonly = []\n[agents.agy]\ncommand = [\"sh\", \"-c\", \"{echo}\", \"{{prompt}}\"]\n"),
     )
     .unwrap();
     let output = Command::new(env!("CARGO_BIN_EXE_sleepytoken"))
