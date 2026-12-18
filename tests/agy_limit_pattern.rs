@@ -1,3 +1,6 @@
+// The fake agent is a POSIX shell command, as in tests/night.rs.
+#![cfg(unix)]
+
 use std::process::Command;
 
 fn run_agy(reply: &str) -> String {
