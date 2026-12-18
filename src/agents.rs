@@ -111,7 +111,6 @@ const BUILTINS: &[Builtin] = &[
         limits: &[
             r"(?i)(?:quota (?:limit (?:reached|exceeded)|reached)|out of quota|insufficient quota)",
             r#"(?i)(?:"RESOURCE_EXHAUSTED"|RESOURCE_EXHAUSTED:)"#,
-            r"(?i)(?:5-hour|five[- ]hour) limit",
         ],
         sessions: &[
             (
